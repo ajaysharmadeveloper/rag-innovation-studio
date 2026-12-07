@@ -1,0 +1,18 @@
+track,question,source,expected_answer
+campus,What is the minimum attendance required to appear for the end-semester exam?,student_handbook.pdf,At least 75% attendance in every course.
+campus,Can I appear for exams with 70% attendance?,exam_rules.pdf,"Only if the Principal condones the shortage under Rule 4.2.1 (65-75%, medical grounds or approved institute event, Rs 500 fee, form submitted 10 days before the exam)."
+campus,What does Rule 4.2.1 say?,exam_rules.pdf,"Condonation of attendance shortage between 65% and 75%, only on medical grounds or for an approved event, with a Rs 500 fee; below 65% cannot be condoned."
+campus,What is the curfew time for the girls' hostel?,hostel_rules.pdf,9:30 PM (Kalpana Chawla block).
+campus,What is the curfew time for the boys' hostel?,hostel_rules.pdf,10:30 PM (Aryabhata and Raman blocks).
+campus,What CGPA do I need to sit for placement drives?,placement_policy.pdf,A minimum CGPA of 6.5 and no active backlogs.
+campus,When do placement drives start?,placement_policy.pdf,In August; they continue until March.
+campus,How many books can I borrow from the library and for how long?,student_handbook.pdf,Up to 4 books for 14 days.
+campus,What is the supplementary examination fee?,exam_rules.pdf,Rs 1000 per course.
+campus,Who won the IPL in 2025?,NONE,The assistant should say it does not know.
+industry,How much does the CloudNote Pro plan cost?,product_faq.md,Rs 199 per month.
+industry,Is there a student discount on CloudNote?,product_faq.md,"Yes, Pro at 50% off (Rs 99 per month) for up to 2 years with a college email ID."
+industry,What does error code SYNC-409 mean?,support_docs.html,Two devices edited the same note offline; both versions are kept and one is marked Conflicted copy.
+industry,How many days of paid leave do employees get?,hr_policy.pdf,18 days of paid leave per year.
+industry,What is the notice period after confirmation?,hr_policy.pdf,60 days.
+industry,How many days a week can I work from home?,hr_policy.pdf,"Up to 2 days a week with manager approval (not in the first 30 days)."
+industry,What is the salary of the CEO of NimbusSoft?,NONE,The assistant should say it does not know.

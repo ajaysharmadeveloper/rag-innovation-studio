@@ -1,0 +1,34 @@
+# RAG Innovation Studio - Python 3.10+
+# Install:  pip install -r requirements.txt
+
+# Notebooks
+jupyter
+ipykernel
+python-dotenv
+
+# LLM + embeddings (Day 1 & 2)
+openai>=1.40
+
+# Ingestion
+pypdf
+requests
+beautifulsoup4
+
+# Chunking
+langchain-text-splitters
+
+# Embeddings maths + evaluation tables
+numpy
+pandas
+
+# Vector database (all demos and labs)
+chromadb>=0.5
+
+# Hybrid search
+rank-bm25
+
+# Re-ranking (local cross-encoder; downloads a small model on first use, do this in pre-work)
+sentence-transformers
+
+# Capstone bonus UI
+gradio
