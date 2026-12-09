@@ -7,6 +7,13 @@ Trainers: Ajay Kumar Sharma and Bhuvnesh Mathur (XpertsTech Solution)
 
 This repository is your starter kit: setup, document sets and notebooks with headings and empty ✍️ cells. **You write the code yourself**, step by step, as the trainer goes through the slides. Over two days you build an AI assistant that answers questions from your own documents, cites its sources, says "I don't know" when the answer is not there, and is measured with real numbers.
 
+**What we build: the College Admission & Placement Helpdesk.** One assistant grows step by step through every notebook. Students ask it about admission rules, fees, eligibility, placement rules and company criteria; it answers from the college's PDFs with the page it used, and says "I don't know" when the PDFs do not cover the question.
+
+```text
+"Can a BCA student sit for the Kavachin Security Labs drive?"
+→ "No. Only B.Tech CSE and IT students are eligible [company_criteria.pdf, p.2]."
+```
+
 ```text
 INDEXING (once)   Documents → Load → Chunk → Embed → Store in Vector DB
 QUERY (each ask)  Question → Embed → Retrieve top-k → Re-rank → Prompt + Context → LLM → Answer + Citations
@@ -52,7 +59,7 @@ rag-innovation-studio/
 │   ├── starter.ipynb
 │   ├── test-questions.csv
 │   └── documents/
-│       ├── campus/                        # handbook, exam rules, placement, hostel
+│       ├── campus/                        # Helpdesk: admission, fees, placement, company criteria, handbook, exam, hostel
 │       └── industry/                      # product FAQ, HR policy, support docs
 │
 ├── data/
@@ -159,7 +166,7 @@ Open `00-setup-check.ipynb` and run all cells. Every step should print ✅. It a
 
 ### Following along with the slides
 
-The slides and the notebooks move together. Every slide where you run something has a **STUDENTS** bar at the bottom that names the notebook and the steps to run at that moment, for example `day-1/02-document-ingestion.ipynb · steps 1–7, then TRY THIS`. The step numbers on the slides are the numbered headings in each notebook.
+The slides and the notebooks move together. The trainer tells you which notebook and which steps to open at each point. The step numbers are the numbered headings in each notebook.
 
 ### How every notebook is laid out
 
@@ -198,10 +205,10 @@ In the core notebooks (01–09) you write plain Python, so every RAG stage is vi
 
 Teams of 3–4 pick a track and build an assistant in `capstone/starter.ipynb`.
 
-| Track | Documents |
-|---|---|
-| Campus | student handbook, exam rules, hostel rules, placement policy |
-| Industry | product FAQ, support docs, HR policy |
+| Track | Assistant | Documents |
+|---|---|---|
+| Campus | College Admission & Placement Helpdesk (the one you built since Day 1) | admission rules, fee structure, placement policy, company criteria, student handbook, exam rules, hostel rules |
+| Industry | NimbusSoft help assistant | product FAQ, support docs, HR policy |
 
 **Minimum requirements:** ingestion with metadata, a chosen chunking strategy (and why), embeddings + vector DB, retrieval with at least one of metadata filter / hybrid search / re-ranking, grounded answers with citations, "I don't know" for out-of-scope questions, and evaluation on 5–10 test questions (hit@k + groundedness).
 
@@ -209,7 +216,7 @@ Teams of 3–4 pick a track and build an assistant in `capstone/starter.ipynb`.
 
 **Demo (3–4 minutes):** use case → pipeline choices → live question with citation → out-of-scope question → evaluation numbers → one thing that improved the score.
 
-The documents in `capstone/documents/` and `data/` describe a fictional college (Example Institute of Technology) and a fictional company (NimbusSoft). They were written for practice; any resemblance to real rules is coincidence.
+The documents in `capstone/documents/` and `data/` describe a fictional college (Example Institute of Technology), the fictional companies on its placement list, and a fictional company (NimbusSoft). They were written for practice; any resemblance to real rules is coincidence.
 
 ---
 
